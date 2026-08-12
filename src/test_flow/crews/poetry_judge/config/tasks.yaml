@@ -1,0 +1,14 @@
+judge_poetry_task:
+  description: >
+    Judge the following poem written on {topic}.
+
+    Poem:
+    {poem}
+
+    Decide whether to Approve or Disapprove.
+    If Disapproved, provide clear, actionable feedback the poet can use to revise.
+  expected_output: >
+    A structured judgment for the poem on {topic} with:
+    - judgment: exactly "Approved" or "Disapproved"
+    - feedback: reasoning for the judgment (actionable revision notes if Disapproved)
+  agent: poet_judge

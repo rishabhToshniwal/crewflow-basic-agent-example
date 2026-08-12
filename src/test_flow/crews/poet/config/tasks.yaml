@@ -1,0 +1,17 @@
+recite_poem_task:
+  description: >
+    Write a 2-3 lines of poem on {topic}.
+
+    If a previous poem and feedback are provided below, treat this as a revision:
+    improve that poem so it addresses the feedback while staying on topic.
+
+    Previous poem:
+    {poem}
+
+    Feedback:
+    {feedback}
+  expected_output: >
+    Only the 2-3 line poem text on {topic} (revised if feedback was provided).
+    No titles, explanations, or extra commentary. Use the write_poem_file tool
+    to save it, then return only the poem as your final answer.
+  agent: poet
