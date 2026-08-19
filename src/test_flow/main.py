@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-import test_flow.proxy_patch
+# import test_flow.proxy_patch  # uncomment if behind corp proxy (disables SSL verify)
 from pathlib import Path
 
 from pydantic import BaseModel
